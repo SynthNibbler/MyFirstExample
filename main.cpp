@@ -1,5 +1,6 @@
 #include <iostream>
 #include <cmath>
+using std::cin;
 
 int main()
 {
@@ -8,7 +9,7 @@ int main()
 
     int x,y;
 
-    std::cin >> x >> y;
+    cin >> x >> y;
     std::cout << "Addition: " << x + y << std::endl;
     std::cout << "Subtraction: " << x - y << std::endl;
     std::cout << "Multiplication: " << x * y << std::endl;
